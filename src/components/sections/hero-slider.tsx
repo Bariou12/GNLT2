@@ -157,12 +157,7 @@ export default function HeroSlider() {
         </div>
       </motion.div>
 
-      <style jsx>{`
-        @keyframes scrollPulse {
-          0%, 100% { opacity: 0.3; transform: scaleY(1); }
-          50% { opacity: 0.8; transform: scaleY(1.3); }
-        }
-      `}</style>
+
     </section>
   );
 }
