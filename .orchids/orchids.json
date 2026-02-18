@@ -1,0 +1,10 @@
+{
+  "projectId": "7934785f-850e-4a58-9af3-d9bca6dc6cf5",
+  "createdAt": 1771397126839,
+  "version": "1.0",
+  "startupCommands": [
+    "yarn install; yarn dev"
+  ],
+  "templateId": "any",
+  "detectedFramework": "nextjs"
+}
