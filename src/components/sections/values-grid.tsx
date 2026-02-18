@@ -31,6 +31,8 @@ const values = [
   },
 ];
 
+const ease = [0.22, 1, 0.36, 1] as [number, number, number, number];
+
 const ValuesGrid: React.FC = () => {
   const ref = useRef<HTMLElement>(null);
   const isInView = useInView(ref, { once: true, margin: "-60px" });
