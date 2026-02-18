@@ -10,10 +10,12 @@ const MissionStatement: React.FC = () => {
   const ref = useRef<HTMLElement>(null);
   const isInView = useInView(ref, { once: true, margin: "-80px" });
 
+  const ease = [0.22, 1, 0.36, 1] as [number, number, number, number];
+
   const fadeUp = (delay = 0) => ({
     initial: { opacity: 0, y: 40 },
     animate: isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 40 },
-    transition: { duration: 1.1, ease: [0.22, 1, 0.36, 1], delay },
+    transition: { duration: 1.1, ease, delay },
   });
 
   return (
