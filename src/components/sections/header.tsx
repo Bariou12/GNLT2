@@ -174,7 +174,7 @@ const Header = () => {
             initial={{ opacity: 0, x: "100%" }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: "100%" }}
-            transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.4, ease }}
             className="fixed inset-0 z-[98] flex flex-col pt-24 px-8"
             style={{ background: "rgba(10,10,12,0.98)", backdropFilter: "blur(20px)" }}
           >
