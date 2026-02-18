@@ -1,9 +1,9 @@
 {
-  "projectId": "7934785f-850e-4a58-9af3-d9bca6dc6cf5",
+  "projectId": "5573b10c-465d-4c92-af37-2e28788692b6",
   "createdAt": 1771397126839,
   "version": "1.0",
   "startupCommands": [
-    "yarn install; yarn dev"
+    "bun install; bun run dev"
   ],
   "templateId": "any",
   "detectedFramework": "nextjs"
