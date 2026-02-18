@@ -91,7 +91,7 @@ const Footer: React.FC = () => {
               key={group.heading}
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1], delay: 0.1 + gIndex * 0.1 }}
+              transition={{ duration: 0.9, ease, delay: 0.1 + gIndex * 0.1 }}
             >
               <div className="flex items-center gap-3 mb-6">
                 <div className="w-4 h-px bg-[#c9a84c] opacity-60" />
