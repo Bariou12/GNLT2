@@ -49,7 +49,7 @@ const Footer: React.FC = () => {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.9, ease }}
             className="lg:col-span-1"
           >
             <div className="flex items-center gap-3 mb-6">
