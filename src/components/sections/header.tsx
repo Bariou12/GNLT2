@@ -5,6 +5,8 @@ import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronDown, Menu, X } from "lucide-react";
 
+const ease = [0.22, 1, 0.36, 1] as [number, number, number, number];
+
 const navItems = [
   {
     label: "G∴L∴N∴T∴",
