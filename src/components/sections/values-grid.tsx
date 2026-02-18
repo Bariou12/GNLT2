@@ -88,7 +88,7 @@ const ValuesGrid: React.FC = () => {
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{
                 duration: 1,
-                ease: [0.22, 1, 0.36, 1],
+                ease,
                 delay: 0.2 + index * 0.15,
               }}
               className="group relative flex flex-col items-center text-center p-12 lg:p-16 overflow-hidden"
